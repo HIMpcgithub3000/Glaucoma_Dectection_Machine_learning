@@ -1,0 +1,11 @@
+fundus_path,oct_path,age,iop,gender,label
+examples/sample_fundus.png,examples/sample_oct.png,50.0,15.0,M,0
+examples/sample_fundus.png,examples/sample_oct.png,52.0,19.5,F,0
+examples/sample_fundus.png,examples/sample_oct.png,54.0,24.0,M,0
+examples/sample_fundus.png,examples/sample_oct.png,56.0,15.0,F,0
+examples/sample_fundus.png,examples/sample_oct.png,58.0,19.5,M,0
+examples/sample_fundus.png,examples/sample_oct.png,60.0,24.0,F,1
+examples/sample_fundus.png,examples/sample_oct.png,62.0,15.0,M,1
+examples/sample_fundus.png,examples/sample_oct.png,64.0,19.5,F,1
+examples/sample_fundus.png,examples/sample_oct.png,66.0,24.0,M,1
+examples/sample_fundus.png,examples/sample_oct.png,68.0,15.0,F,1

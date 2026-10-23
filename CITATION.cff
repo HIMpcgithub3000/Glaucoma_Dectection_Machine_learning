@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you utilize this repository, multimodal dataset schema, or architecture in your research, please cite it as below."
+title: "Explainable Multimodal Deep Learning for Early Glaucoma Detection"
+authors:
+  - family-names: "Sharma"
+    given-names: "Himanshu"
+    affiliation: "School of Engineering & Technology, BML Munjal University"
+    email: "himanshu.sharma1.23cse@bmu.edu.in"
+date-released: 2026-02-12
+url: "https://github.com/HIMpcgithub3000/Glaucoma_Dectection_Machine_learning"
+repository-code: "https://github.com/HIMpcgithub3000/Glaucoma_Dectection_Machine_learning.git"
+keywords:
+  - glaucoma-detection
+  - multimodal-learning
+  - deep-learning
+  - pytorch
+  - grad-cam
+  - medical-imaging
+  - ophthalmology
